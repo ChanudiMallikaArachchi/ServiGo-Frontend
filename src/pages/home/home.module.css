@@ -1,0 +1,74 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  padding: 0 60px;
+  background: linear-gradient(to right, #0f172a, #020617);
+  color: white;
+}
+
+.text {
+  max-width: 700px;
+  text-align: center;
+}
+
+.text h1 {
+  font-size: 48px;
+  max-width: 600px;
+}
+
+.text p {
+  margin: 20px 0;
+  font-size: 18px;
+  color: #cbd5f5;
+}
+
+.subBtn {
+  background-color: #020617;
+  color: #88c0d8;
+  border-color: #88c0d8;
+  border-width: 3px;
+}
+
+.subBtn:hover{
+  background-color: #88c0d8;
+  color: black;
+}
+
+.viewBtn{
+    background-color: #88c0d8;
+    border: none;
+}
+
+.btngroup{
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+}
+
+.text button {
+  padding: 14px 26px;
+  border-radius: 8px;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 15px;
+}
+
+
+.text button:hover{
+  transform: translateY(-4px) scale(1.03);
+}
+
+.separator {
+  border: none;            
+  border-top: 2px solid #2b3e6b; 
+  margin: 1px 0;           
+  width: 100%;              
+  margin-left: auto;
+  margin-right: auto;
+}
+ 

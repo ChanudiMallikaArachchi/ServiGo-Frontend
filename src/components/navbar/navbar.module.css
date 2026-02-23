@@ -1,0 +1,121 @@
+.navbar {
+  position: sticky;         /* makes it stick */
+  top: 0;                   /* stick at the top */
+  z-index: 1000;            /* stay above other content */
+  width: 100%;
+  background-color: #1c2b4f;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.navLinks {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.navLinks li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navLinks li a:hover {
+  color: #38bdf8;   /* accent color on hover */
+}
+
+
+/* LEFT: Logo + Brand */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo img {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.brand {
+  font-size: 28px;
+  font-weight:100;
+  font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* CENTER: Navigation */
+.center {
+  display: flex;
+  align-items: center;
+  gap: 100px; /* space between main & extra links */
+}
+
+.mainLinks,
+.extraLinks {
+  display: flex;
+  gap: 30px;
+}
+
+.mainLinks span,
+.extraLinks span {
+  cursor: pointer;
+  font-size: 19px;
+  transition: color 0.2s ease;
+  font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+.mainLinks span:hover,
+.extraLinks span:hover {
+  color: #88c0d8;
+
+}
+
+/* underline appears ONLY when cursor is on the text */
+.mainLinks span:hover,
+.extraLinks span:hover {
+  border-bottom: 2px solid #88c0d8;
+}
+
+/* RIGHT: Auth buttons */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.authBtn {
+  background-color: #88c0d8;
+  border: none;
+  color: #020617;
+  padding: 7px 16px;
+  border-radius: 6px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.authBtnOutline {
+  background: transparent;
+  border: 1px solid #88c0d8;
+  color: #88c0d8;
+  padding: 7px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.authBtn:hover {
+  opacity: 0.9;
+}
+
+.authBtnOutline:hover {
+  background-color: #88c0d8;
+  color: #020617;
+}
+

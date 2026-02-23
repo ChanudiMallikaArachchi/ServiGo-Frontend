@@ -1,0 +1,110 @@
+/* Page container */
+.container {
+  min-height: 100vh;
+  background-color: #162044;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Card wrapper */
+.formContainer {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 550px;
+  padding: 35px 40px;
+  border-radius: 18px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Title */
+.formContainer h1 {
+  text-align: center;
+  font-size: 36px;
+  color: #1e2f56;
+  margin-bottom: 8px;
+}
+
+/* Subtitle */
+.formContainer p {
+  text-align: center;
+  font-size: 15px;
+  color: #475569;
+  margin-bottom: 30px;
+}
+
+/* Form layout */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Labels */
+.form label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e2f56;
+  margin-top: 10px;
+}
+
+/* Inputs */
+.form input[type="text"],
+.form input[type="email"],
+.form input[type="file"],
+.form select {
+  padding: 12px 14px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 2px solid #cbd5e1;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+/* Focus effect */
+.form input:focus {
+  border-color: #1e2f56;
+  box-shadow: 0 0 0 3px rgba(30, 47, 86, 0.25);
+}
+
+/* File input */
+.form input[type="file"] {
+  background-color: #f8fafc;
+  cursor: pointer;
+}
+
+/* Save button */
+.form button {
+  margin-top: 25px;
+  padding: 14px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 10px;
+  border: none;
+  background-color: #1e2f56;
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.form button:hover {
+  background-color: #162044;
+  transform: translateY(-4px) scale(1.03);
+}
+
+/* Active effect */
+.form button:active {
+  transform: translateY(0);
+}
+
+.select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 2px solid #1e2f56;
+  font-size: 16px;
+  background-color: #fff;
+}

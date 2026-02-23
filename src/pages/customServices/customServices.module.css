@@ -1,0 +1,403 @@
+/* .page {
+  min-height: 100vh;
+  background-color: #0f172a;  
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+.form {
+  background-color: #ffffff;
+  padding: 30px 35px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form h3 {
+  text-align: center;
+  font-size: 28px;
+  color: #2b3e6b;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #2b3e6b;
+  padding-bottom: 6px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.content label {
+  font-size: 18px;
+  color: #1f2937;
+  margin-bottom: 4px;
+}
+
+.content input {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 2px solid #1f2937;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.3s ease;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.content input:focus {
+  border-color: #2b3e6b;
+  box-shadow: 0 0 0 3px rgba(43, 62, 107, 0.3);
+}
+
+.content input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  filter: invert(0.5);
+}
+
+.content input[readonly] {
+  background-color: #f0f0f0;
+  color: #1f2937;
+  cursor: not-allowed;
+}
+
+.content input[readonly] {
+  margin-bottom: 20px; 
+}
+
+.form button {
+  padding: 10px 12px;
+  font-size: 4px;
+  border-radius: 8px;
+  border: none;
+  background-color: #2b3e6b;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.form button:hover {
+  background-color: #1e2f55;
+  transform: translateY(-2px);
+}
+
+.detailsBox label {
+  display: block;           
+  font-size: 18px;
+  color: #1f2937;
+  margin-bottom: 12px;     
+}
+
+.detailsBox input,
+.detailsBox input[type="date"],
+.detailsBox input[readonly] {
+  font-family: 'Arial', sans-serif;
+  font-size: 18px;
+  color: #1f2937;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 2px solid #1f2937;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 20px;    
+}
+
+.detailsBox input:focus,
+.detailsBox input[type="date"]:focus {
+  border-color: black;
+  box-shadow: 0 0 0 3px black;
+}
+
+.detailsBox input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  filter: invert(0);
+}
+
+.detailsBox input[readonly] {
+  background-color: #f0f0f0;
+  cursor: not-allowed;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  gap: 15px;
+}
+
+.buttons button {
+  padding: 12px 25px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.backBtn {
+  background-color: #e5e7eb;
+  color: #1f2937;
+}
+
+.backBtn:hover {
+  background-color: #d1d5db;
+}
+
+.submitBtn {
+  background-color: #2b3e6b;
+  color: white;
+}
+
+.submitBtn:hover {
+  background-color: #1e2f55;
+  transform: translateY(-2px);
+}
+
+.content select {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 2px solid #1f2937; 
+  background-color: #ffffff;
+  color: #1f2937;
+  outline: none;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+  appearance: none; 
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+.content select:focus {
+  border-color: #2b3e6b;
+  box-shadow: 0 0 0 3px rgba(43, 62, 107, 0.3);
+}
+
+.content select {
+  background-image: url("data:image/svg+xml;charset=US-ASCII,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6'><polygon points='0,0 10,0 5,6' style='fill:%231f2937'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 10px 6px;
+  padding-right: 30px; 
+}
+
+.content select + label,
+.content label + select {
+  margin-top: 6px;
+}
+
+.content select:disabled {
+  background-color: #f0f0f0;
+  color: #888;
+  cursor: not-allowed;
+}
+
+.content input,
+.content input[type="date"],
+.content input[readonly],
+.content select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 2px solid #1f2937;
+  font-size: 16px;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 6px; 
+}
+
+.content input:focus,
+.content input[type="date"]:focus,
+.content select:focus {
+  border-color: #2b3e6b;
+  box-shadow: 0 0 0 3px rgba(43, 62, 107, 0.3);
+} */
+
+
+/* Container for the page */
+.page {
+  min-height: 100vh;
+  background-color: #0f172a;  /* Dark page background */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Form styling */
+.form {
+  background-color: #ffffff;
+  padding: 30px 35px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Form title */
+.form h3 {
+  text-align: center;
+  font-size: 28px;
+  color: #2b3e6b;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #2b3e6b;
+  padding-bottom: 6px;
+}
+
+/* Grouping inputs, selects, and labels */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Labels */
+.content label {
+  font-size: 18px;
+  color: #1f2937;
+  margin-bottom: 6px;  /* Space between label and input/select */
+  display: block;
+}
+
+/* All inputs, selects, and readonly fields */
+.content input,
+.content input[type="date"],
+.content input[readonly],
+.content select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 2px solid #1f2937;
+  font-size: 16px;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 16px;  /* Uniform spacing between fields */
+  font-family: 'Arial', sans-serif;
+  color: #1f2937;
+  background-color: #ffffff;
+}
+
+/* Focus effect for all form controls */
+.content input:focus,
+.content input[type="date"]:focus,
+.content select:focus {
+  border-color: #2b3e6b;
+  box-shadow: 0 0 0 3px rgba(43, 62, 107, 0.3);
+}
+
+/* Readonly fields style */
+.content input[readonly] {
+  background-color: #f0f0f0;
+  cursor: not-allowed;
+}
+
+/* Calendar icon for date inputs */
+.content input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  filter: invert(0.5);
+}
+
+/* Style for all select dropdowns */
+.content select {
+  appearance: none;      /* remove default arrows */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6'><polygon points='0,0 10,0 5,6' style='fill:%231f2937'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 10px 6px;
+  padding-right: 30px;  /* space for custom arrow */
+}
+
+/* Optional: disabled state for select */
+.content select:disabled {
+  background-color: #f0f0f0;
+  color: #888;
+  cursor: not-allowed;
+}
+
+/* Details box for start/end dates */
+.detailsBox {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.detailsBox label {
+  margin-bottom: 6px;
+  font-size: 18px;
+  color: #1f2937;
+}
+
+.detailsBox input,
+.detailsBox input[type="date"],
+.detailsBox input[readonly] {
+  margin-bottom: 16px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 2px solid #1f2937;
+  font-size: 16px;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.detailsBox input:focus,
+.detailsBox input[type="date"]:focus {
+  border-color: #2b3e6b;
+  box-shadow: 0 0 0 3px rgba(43, 62, 107, 0.3);
+}
+
+.detailsBox input[readonly] {
+  background-color: #f0f0f0;
+  cursor: not-allowed;
+}
+
+/* Buttons container */
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.buttons button {
+  padding: 12px 35px;
+  font-size: 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.backBtn {
+  background-color: #e5e7eb;
+  color: #1f2937;
+}
+
+.backBtn:hover {
+  background-color: #d1d5db;
+}
+
+.submitBtn {
+  background-color: #2b3e6b;
+  color: white;
+}
+
+.submitBtn:hover {
+  background-color: #1e2f55;
+  transform: translateY(-2px);
+}

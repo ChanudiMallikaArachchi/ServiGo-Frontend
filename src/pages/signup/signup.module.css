@@ -1,0 +1,316 @@
+/* .leftbox {
+  width: 500px;
+  margin: 20px auto;
+  padding: 20px 20px 50px;
+  background-color: white;
+  border-radius: 12px;
+  border: 2px solid #2b3e6b;
+}
+
+.name{
+  color: black;
+}
+
+.email{
+  color: black;
+}
+
+.password{
+  color: black;
+}
+
+.signup {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #2b3e6b;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  color: #333;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.input {
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1.5px solid #2b3e6b;
+  background-color: white;
+}
+
+.input:focus {
+    outline: none;
+    border-color: #2b3e6b;
+}
+
+.button {
+  margin-top: 15px;
+  margin-bottom: 20px;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #2b3e6b;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.button:hover {
+  background-color: #2b3e6b;
+}
+
+.text {
+  font-size: 14px;
+  text-align: center;
+  color: #777;
+}
+
+.link {
+  color: #2b3e6b;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.orSeparator {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 20px 0;
+  color: #2b3e6b;
+  font-weight: bold;
+}
+
+.orSeparator::before,
+.orSeparator::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #2b3e6b;
+  margin: 0 10px;
+}
+
+.googleButton {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #2b3e6b;
+  background-color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: bold;
+}
+
+.googleButton:hover {
+  background-color: rgba(240, 172, 45, 0.15);
+}
+
+.googleIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.signgoogle {
+  color: black;
+} */
+
+.page {
+  min-height: 100vh;
+  background-color: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  max-width: 1000px;
+  background-color: white;
+  border-radius: 16px;  /* optional overall radius */
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+  overflow: hidden;
+  border: 2px solid #2b3e6b;
+}
+
+.leftbox {
+  flex: 1;
+  padding: 40px;
+  width: 500px;
+  margin: 20px auto;
+  padding: 20px 20px 50px;
+  background-color: white;
+  border-radius: 12px;
+  /* border: 2px solid #2b3e6b; */
+}
+
+.name{
+  color: black;
+}
+
+.email{
+  color: black;
+}
+
+.password{
+  color: black;
+}
+
+.signup {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #2b3e6b;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  color: #333;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.input {
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1.5px solid #2b3e6b;
+  background-color: white;
+}
+
+.input:focus {
+    outline: none;
+    border-color: #2b3e6b;
+}
+
+.button {
+  margin-top: 15px;
+  margin-bottom: 20px;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #2b3e6b;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.button:hover {
+  background-color: #2b3e6b;
+}
+
+.text {
+  font-size: 14px;
+  text-align: center;
+  color: #777;
+}
+
+.link {
+  color: #2b3e6b;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.orSeparator {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 20px 0;
+  color: #2b3e6b;
+  font-weight: bold;
+}
+
+.orSeparator::before,
+.orSeparator::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #2b3e6b;
+  margin: 0 10px;
+}
+
+.googleButton {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #2b3e6b;
+  background-color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: bold;
+}
+
+.googleButton:hover {
+  background-color: rgba(240, 172, 45, 0.15);
+}
+
+.googleIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.signgoogle {
+  color: black;
+}
+
+.rightbox {
+  flex: 1;
+  background-color: #2b3e6b;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+
+  /* border-top-left-radius: 16px;
+  border-bottom-left-radius: 16px; */
+}
+
+.rightbox h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.rightbox p {
+  font-size: 18px;
+  text-align: center;
+  opacity: 0.9;
+}
+
+.backBtn {
+  align-self: center;   /* stays left */
+  border: none;
+  background-color: white;
+  color: #2b3e6b;
+  font-size: 22px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 30px;
+}
+
+.backBtn:hover {
+  text-decoration: underline;
+}
